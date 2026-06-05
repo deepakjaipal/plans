@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Annual Maintenance Plans</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f5f7fa;
+            padding: 60px 20px;
+        }
+
+        .heading {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .heading h1 {
+            font-size: 42px;
+            color: #1f2937;
+            margin-bottom: 10px;
+        }
+
+        .heading p {
+            color: #6b7280;
+            font-size: 16px;
+        }
+
+        .pricing-wrapper {
+            max-width: 1300px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .plan-card {
+            background: #fff;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, .08);
+            transition: .4s;
+            position: relative;
+        }
+
+        .plan-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .plan-header {
+            padding: 35px;
+            text-align: center;
+            color: #fff;
+        }
+
+        .basic .plan-header {
+            background: linear-gradient(135deg, #2563eb, #1d4ed8);
+        }
+
+        .professional .plan-header {
+            background: linear-gradient(135deg, #10b981, #059669);
+        }
+
+        .premium .plan-header {
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+        }
+
+        .plan-name {
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        .price {
+            font-size: 48px;
+            font-weight: 700;
+            margin-top: 15px;
+        }
+
+        .price span {
+            font-size: 16px;
+            font-weight: 400;
+        }
+
+        .plan-body {
+            padding: 35px;
+        }
+
+        .plan-body ul {
+            list-style: none;
+        }
+
+        .plan-body li {
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+            color: #374151;
+            font-size: 15px;
+        }
+
+        .plan-body li:last-child {
+            border: none;
+        }
+
+        .plan-body li::before {
+            content: "✓";
+            color: #10b981;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        .response {
+            margin-top: 25px;
+            padding: 15px;
+            background: #f3f4f6;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: 600;
+            color: #111827;
+        }
+
+        .btn {
+            display: block;
+            width: 90%;
+            margin: 25px auto 0;
+            text-align: center;
+            text-decoration: none;
+            color: #fff;
+            padding: 14px;
+            border-radius: 10px;
+            font-weight: 600;
+        }
+
+        .basic .btn {
+            background: #2563eb;
+        }
+
+        .professional .btn {
+            background: #10b981;
+        }
+
+        .premium .btn {
+            background: #f59e0b;
+        }
+
+        .recommended {
+            position: absolute;
+            top: 15px;
+            right: -35px;
+            background: #ef4444;
+            color: #fff;
+            padding: 8px 40px;
+            transform: rotate(45deg);
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .extra-section {
+            max-width: 1300px;
+            margin: 70px auto 0;
+            background: #fff;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
+        }
+
+        .extra-section h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #1f2937;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table th {
+            background: #111827;
+            color: #fff;
+            padding: 15px;
+        }
+
+        table td {
+            padding: 15px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        table tr:hover {
+            background: #f9fafb;
+        }
+
+        .footer-note {
+            text-align: center;
+            margin-top: 50px;
+            color: #6b7280;
+            font-size: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="heading">
+        <h1>Website Annual Maintenance Plans</h1>
+        <p>Professional Website Maintenance & Support Packages</p>
+    </div>
+
+    <div class="pricing-wrapper">
+
+        <!-- Basic -->
+        <div class="plan-card basic">
+            <div class="plan-header">
+                <div class="plan-name">Basic Plan</div>
+                <div class="price">₹30,000 <span>/ Year</span></div>
+            </div>
+
+            <div class="plan-body">
+                <ul>
+                    <li>Website Uptime Monitoring</li>
+                    <li>Monthly Backups</li>
+                    <li>Security Updates</li>
+                    <li>SSL Monitoring</li>
+                    <li>Contact Form Maintenance</li>
+                    <li>Broken Link Check</li>
+                    <li>Monthly Performance Check</li>
+                    <li>2 Content Updates / Month</li>
+                    <li>Email Support</li>
+                </ul>
+
+                <div class="response">
+                    Response Time: 48 Hours
+                </div>
+
+                <a href="#" class="btn">Choose Plan</a>
+            </div>
+        </div>
+
+        <!-- Professional -->
+        <div class="plan-card professional">
+
+            <div class="recommended">
+                RECOMMENDED
+            </div>
+
+            <div class="plan-header">
+                <div class="plan-name">Professional Plan</div>
+                <div class="price">₹60,000 <span>/ Year</span></div>
+            </div>
+
+            <div class="plan-body">
+                <ul>
+                    <li>Everything in Basic Plan</li>
+                    <li>Weekly Backups</li>
+                    <li>Malware Security Scan</li>
+                    <li>WordPress & Plugin Updates</li>
+                    <li>8 Content Updates / Month</li>
+                    <li>Banner & Image Updates</li>
+                    <li>Landing Page Modifications</li>
+                    <li>SEO Health Monitoring</li>
+                    <li>Google Analytics Monitoring</li>
+                    <li>Speed Optimization</li>
+                    <li>Priority Support</li>
+                </ul>
+
+                <div class="response">
+                    Response Time: 24 Hours
+                </div>
+
+                <a href="#" class="btn">Choose Plan</a>
+            </div>
+        </div>
+
+        <!-- Premium -->
+        <div class="plan-card premium">
+            <div class="plan-header">
+                <div class="plan-name">Premium Plan</div>
+                <div class="price">₹1,20,000 <span>/ Year</span></div>
+            </div>
+
+            <div class="plan-body">
+                <ul>
+                    <li>Everything in Professional Plan</li>
+                    <li>Unlimited Content Updates</li>
+                    <li>12 New Pages / Year</li>
+                    <li>Blog Posting Support</li>
+                    <li>Monthly SEO Reports</li>
+                    <li>Lead Tracking Setup</li>
+                    <li>Conversion Tracking</li>
+                    <li>Performance Optimization</li>
+                    <li>Emergency Recovery</li>
+                    <li>Dedicated Support Manager</li>
+                    <li>WhatsApp Priority Support</li>
+                </ul>
+
+                <div class="response">
+                    Response Time: 4-8 Hours
+                </div>
+
+                <a href="#" class="btn">Choose Plan</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="extra-section">
+        <h2>Additional Services (Outside AMC)</h2>
+
+        <table>
+            <tr>
+                <th>Service</th>
+                <th>Cost</th>
+            </tr>
+
+            <tr>
+                <td>New Landing Page</td>
+                <td>₹3,000 - ₹7,000</td>
+            </tr>
+
+            <tr>
+                <td>New Feature Development</td>
+                <td>₹5,000+</td>
+            </tr>
+
+            <tr>
+                <td>Payment Gateway Integration</td>
+                <td>₹8,000+</td>
+            </tr>
+
+            <tr>
+                <td>CRM Integration</td>
+                <td>₹10,000+</td>
+            </tr>
+
+            <tr>
+                <td>Website Redesign</td>
+                <td>Custom Quote</td>
+            </tr>
+
+            <tr>
+                <td>Content Writing</td>
+                <td>₹500 - ₹1,500 / Page</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="footer-note">
+        © 2026 Website Annual Maintenance Contract (AMC) Proposal
+    </div>
+
+</body>
+
+</html>
